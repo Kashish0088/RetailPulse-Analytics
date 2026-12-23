@@ -131,16 +131,6 @@ The dashboard has been tested to ensure:
 
 <img src="images/dashboard_screenshot.jpeg" width="700">
 
-Example:
-
-```
-Screenshots/
-    Dashboard_Overview.png
-    Sales_Analysis.png
-    Customer_Insights.png
-    Product_Performance.png
-```
-
 ---
 
 ## What We Learned
