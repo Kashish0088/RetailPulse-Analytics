@@ -129,7 +129,7 @@ The dashboard has been tested to ensure:
 
 ## Dashboard Preview
 
-Add screenshots of the dashboard in the `Screenshots` folder and reference them here.
+[images/dashboard_screenshot.jpeg]
 
 Example:
 
