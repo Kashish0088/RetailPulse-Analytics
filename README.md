@@ -129,7 +129,7 @@ The dashboard has been tested to ensure:
 
 ## Dashboard Preview
 
-[images/dashboard_screenshot.jpeg]
+<img src="images/dashboard_screenshot.jpeg" width="700">
 
 Example:
 
